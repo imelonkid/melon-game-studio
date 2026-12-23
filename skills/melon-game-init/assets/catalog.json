@@ -1,0 +1,27 @@
+{
+  "three": {
+    "version": "0.175.0",
+    "license": "MIT",
+    "source": "https://github.com/mrdoob/three.js/tree/r175",
+    "use": "Web 3D 参考版本，来自 Foldfall 锁定依赖"
+  },
+  "godot": {
+    "version": "4.8",
+    "license": "MIT",
+    "source": "https://godotengine.org/download/archive/4.8-stable/",
+    "use": "GDScript 编辑器，导出模板与引擎版本一致"
+  },
+  "godot-ai": {
+    "version": "4.6.2",
+    "license": "MIT",
+    "source": "https://github.com/hi-godot/godot-ai/releases/download/v4.6.2/godot-ai-v4-plugin.zip",
+    "sha256": "3b47ea425873a76de25b67d1920913290d5ac59dafdf6a3f84046e53d436b9b3",
+    "use": "可选开发插件，Godot 4.7+ 的 4.x，服务版本与插件同步"
+  },
+  "vite": {
+    "version": "6.4.6",
+    "license": "MIT",
+    "source": "https://www.npmjs.com/package/vite/v/6.4.6",
+    "use": "Web 开发与相对路径构建"
+  }
+}

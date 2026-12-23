@@ -1,0 +1,4 @@
+interface:
+  display_name: "Melon Game Init"
+  short_description: "选择游戏引擎，创建独立项目并按需接入 Godot AI 和香蕉厨房"
+  default_prompt: "用 $melon-game-init 为我的游戏选择引擎并建立可独立运行的项目骨架。"
